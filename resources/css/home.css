@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '/resource/home.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+header{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    width:211vh;
+
+    .textoTopo{
+        font-size: 65px;
+        color: rgb(0, 245, 163);
+        font-family: Holtwood One SC;
+        border-radius: 10px;
+    }
+}
+
+body{
+    display: grid;
+    justify-content: center;
+    background-image: url("/public/FundoBody.png");
+    background-size: cover; /* cobre toda a pagina */
+    background-position: center; /*centraliza a imagem*/
+    background-repeat: no-repeat; /* não repete */
+
+    .modalPrincipal{
+        align-items: center;
+        border-radius: 8px;
+        background-color: rgb(36, 219, 158);
+        text-align: center;
+        margin-top: 100px;
+        margin-right: 500px;
+        margin-left: 500px;
+        padding: 10px;
+    }
+
+    .modalLogin{
+        align-items: center;
+        border-radius: 8px;
+        text-align: center;
+        margin-top: 10px;
+        margin-right: 500px;
+        margin-left: 500px;
+        padding: 10px;
+    }
+
+    .buttonLogin{
+        background-color: rgb(0, 245, 163);
+        padding: 10px;
+        margin-right: 10px;
+        border-radius: 8px;
+    }
+
+    .buttonCadastrar{
+        background-color: rgb(0, 245, 163);
+        padding: 10px;
+        border-radius: 8px;
+    }
+}
+
+footer{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    width:211vh;
+    margin-top: 295px;
+}
